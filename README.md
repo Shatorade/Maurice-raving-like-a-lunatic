@@ -7,68 +7,70 @@ A beginner-friendly guide to the software, tools, and Python libraries used to b
 
 The following tools have different jobs. Some are development environments, some are Python libraries, and others communicate with hardware.
 
----
+# Python Tools & Libraries: A Beginner's Guide
 
-## 1. Core Software
+A beginner-friendly collection of Python software, libraries, and tools for programming, creative coding, data analysis, and interactive visuals.
 
-| Software | What it does | Website |
+Each link takes you to the official website or installation instructions for that individual tool or package. You'll also find Terminal commands showing how to install, access, and check that each package is working.
+
+## 1. Python & Development Software
+
+These are the main programs used to write, run, and manage Python code.
+
+| Software | Description | Official Download |
 |---|---|---|
-| **Python** | Programming language used to build the project. | https://www.python.org/ |
-| **Anaconda** | Python distribution that includes Conda for managing environments and packages. | https://www.anaconda.com/ |
-| **Conda** | Installs and manages Python libraries and isolated environments. | https://docs.conda.io/ |
-| **JupyterLab** | Interactive workspace for writing and testing Python code. | https://jupyter.org/ |
-| **Arduino IDE** | Programs microcontrollers such as the ESP32. | https://www.arduino.cc/ |
-| **Git** | Tracks code changes and versions. | https://git-scm.com/ |
-| **GitHub** | Hosts code and project documentation online. | https://github.com/ |
+| **Python** | The programming language used to write and run code. | [Download Python](https://www.python.org/downloads/) |
+| **Anaconda** | A Python distribution that includes tools for managing packages and environments. | [Download Anaconda](https://www.anaconda.com/download) |
+| **JupyterLab** | An interactive workspace for writing and testing code in notebooks. | [JupyterLab](https://jupyter.org/install) |
+| **Arduino IDE** | Software for programming microcontrollers and electronics. | [Download Arduino IDE](https://www.arduino.cc/en/software) |
+| **Git** | Tracks changes to code and helps manage projects. | [Download Git](https://git-scm.com/downloads) |
 
-## 2. Python Libraries
+## 2. Python Libraries & Packages
 
-These are additional capabilities that Python can access.
+Python libraries are collections of pre-written tools that give Python additional capabilities. Instead of writing everything from scratch, you can install a library and access its functions in your own programs.
 
-| Library | What it does |
-|---|---|
-| **Pygame** | Creates graphics, animations, windows, and real-time interactive visuals. |
-| **NumPy** | Performs mathematical calculations and works with arrays of numerical data. |
-| **Pandas** | Organizes and analyzes data in tables. |
-| **Matplotlib** | Creates plots, patterns, graphs, and visual experiments. |
-| **OpenCV** | Processes camera images and supports computer vision and motion tracking. |
-| **SciPy** | Provides advanced scientific and mathematical tools. |
-| **Pillow** | Opens, edits, and processes images. |
-| **PySerial** | Allows Python to communicate with devices through serial connections, including an ESP32. |
-| **IPykernel** | Allows Jupyter notebooks to use a particular Python environment. |
+| Package | What it does | Official Website |
+|---|---|---|
+| **Pygame** | Creates graphics, animations, games, and interactive visuals. | [Pygame](https://www.pygame.org/) |
+| **NumPy** | Performs mathematical calculations and works with numerical arrays. | [NumPy](https://numpy.org/) |
+| **Pandas** | Organizes, processes, and analyzes data in tables. | [Pandas](https://pandas.pydata.org/) |
+| **Matplotlib** | Creates graphs, patterns, plots, and visual experiments. | [Matplotlib](https://matplotlib.org/) |
+| **OpenCV** | Processes images and video, including camera-based motion tracking. | [OpenCV](https://opencv.org/) |
+| **SciPy** | Provides advanced mathematical and scientific computing tools. | [SciPy](https://scipy.org/) |
+| **Pillow** | Opens, edits, and processes images. | [Pillow](https://python-pillow.org/) |
+| **PySerial** | Allows Python to communicate with electronics through serial connections. | [PySerial](https://pyserial.readthedocs.io/) |
 
-## 3. Installation Commands
+## 3. Installing Packages Through Terminal
 
-### Create and activate the project environment
+Once Python or Anaconda is installed, you can use Terminal to install individual Python packages.
 
-```bash
-conda create -n lumen-wild python=3.9
-conda activate lumen-wild
-```
-
-### Install the main libraries
+**Using pip:**
 
 ```bash
-conda install -c conda-forge pygame numpy pandas matplotlib opencv scipy pillow jupyterlab ipykernel
+python -m pip install pygame
 ```
 
-### Install serial communication support
+Replace `pygame` with the name of whichever package you want to install.
+
+**Using Conda:**
 
 ```bash
-python -m pip install pyserial
+conda install -c conda-forge numpy
 ```
 
-### Launch JupyterLab
+Replace `numpy` with the package name.
+
+You can also install several packages together:
 
 ```bash
-jupyter lab
+python -m pip install pygame numpy pandas matplotlib opencv-python scipy pillow pyserial jupyterlab
 ```
 
-## 4. What Each Library Looks Like in Python
+## 4. Accessing Packages in Python
 
-These are the commands used inside Python scripts or notebooks to access each library.
+Installing a package makes its tools available to your Python programs. To use a package, import it into your Python script or notebook.
 
-| Library | Python import |
+| Package | Python Import Command |
 |---|---|
 | Pygame | `import pygame` |
 | NumPy | `import numpy as np` |
@@ -79,41 +81,61 @@ These are the commands used inside Python scripts or notebooks to access each li
 | Pillow | `from PIL import Image` |
 | PySerial | `import serial` |
 
-## 5. How These Tools Work Together
+## 5. Checking That Packages Installed Successfully
 
-**Python + Pygame:** Creates the visual environment and animations.
+You can check whether Python can access your packages directly through Terminal.
 
-**NumPy + Matplotlib:** Helps experiment with mathematical patterns, shapes, and visual effects.
-
-**OpenCV:** Uses camera input to detect movement and changes in the environment.
-
-**Python + PySerial:** Sends information between the computer and microcontrollers.
-
-**Arduino IDE + ESP32:** Programs physical electronics, sensors, servos, and lighting.
-
-**JupyterLab:** Provides a place to experiment with code before incorporating it into the main project.
-
-## 6. Check Your Installation
-
-Run this command in Terminal to check that the main libraries are available:
+For example:
 
 ```bash
-python -c "import pygame, numpy, pandas, matplotlib, cv2, scipy; from PIL import Image; import serial; print('LUMEN WILD libraries are ready!')"
+python -c "import pygame; print('Pygame installed successfully!')"
 ```
 
-If you see the success message, the imports worked.
+To check several packages at once:
 
-## 7. Useful Resources
+```bash
+python -c "import pygame, numpy, pandas, matplotlib, cv2, scipy, serial; from PIL import Image; print('All packages imported successfully!')"
+```
 
-- Python tutorials: https://docs.python.org/3/tutorial/
-- Pygame documentation: https://www.pygame.org/docs/
-- NumPy tutorials: https://numpy.org/learn/
-- Pandas tutorials: https://pandas.pydata.org/docs/getting_started/
-- Matplotlib tutorials: https://matplotlib.org/stable/tutorials/
-- OpenCV tutorials: https://docs.opencv.org/
-- SciPy tutorials: https://docs.scipy.org/doc/scipy/tutorial/
-- Arduino documentation: https://docs.arduino.cc/
+If you see the success message without an error, Python was able to import the packages.
+
+You can also check individual package versions:
+
+```bash
+python -m pip show pygame
+```
+
+Replace `pygame` with the package you want to check.
+
+To see all packages installed in your current Python environment:
+
+```bash
+python -m pip list
+```
+
+## 6. Opening JupyterLab
+
+After installing JupyterLab, open it from Terminal:
+
+```bash
+jupyter lab
+```
+
+This launches an interactive coding workspace where you can write Python, run individual sections of code, and experiment with libraries.
+
+## 7. Helpful Learning Resources
+
+- [Python Beginner's Tutorial](https://docs.python.org/3/tutorial/)
+- [Pygame Documentation](https://www.pygame.org/docs/)
+- [NumPy Learning Resources](https://numpy.org/learn/)
+- [Pandas Getting Started](https://pandas.pydata.org/docs/getting_started/)
+- [Matplotlib Tutorials](https://matplotlib.org/stable/tutorials/)
+- [OpenCV Documentation](https://docs.opencv.org/)
+- [SciPy Tutorials](https://docs.scipy.org/doc/scipy/tutorial/)
+- [Arduino Documentation](https://docs.arduino.cc/)
 
 ---
 
+**A note for beginners:** Packages are installed into a particular Python environment. If you install a package in one environment but run Python from another, it may not be available there. Make sure you install and run your packages in the same environment.
 
+Happy experimenting and creative coding!
