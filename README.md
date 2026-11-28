@@ -1,4 +1,6 @@
 # Helpful coding downloads
+<img width="439" height="390" alt="image" src="https://github.com/user-attachments/assets/0c5f87a4-a715-41cd-b410-10e76b5a3753" />
+
 
 A beginner-friendly guide to the software, tools, and Python libraries used to build LUMEN WILD: an interactive light-art installation combining projection, motion tracking, electronics, and physical movement.
 
