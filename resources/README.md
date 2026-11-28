@@ -7,11 +7,6 @@ A collection of useful tools, libraries, documentation, and learning resources f
 - https://www.python.org/
 
 ## Python Libraries
-- NumPy: https://numpy.org/
-- Pygame: https://www.pygame.org/
-- OpenCV: https://opencv.org/
-- Matplotlib: https://matplotlib.org/
-
 ## Programming & Creative Coding
 
 - Python — https://www.python.org/
