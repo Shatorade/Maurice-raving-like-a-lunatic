@@ -65,7 +65,7 @@ python -m pip install pygame numpy pandas matplotlib opencv-python scipy pillow 
 
 ## 4. Accessing Packages in Python
 
-Installing a package makes its tools available to your Python programs. To use a package, import it into your Python script or notebook.
+Installing a package makes it available to your Python programs. To use a package, import it into your Python script or notebook.
 
 | Package | Python Import Command |
 |---|---|
