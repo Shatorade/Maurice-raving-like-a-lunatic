@@ -1,7 +1,4 @@
-# Maurice-raving-like-a-lunatic
-Beginner software installation 
-Add .gitignore
-Software & Installation Guide
+# Helpful coding downloads
 
 A beginner-friendly guide to the software, tools, and Python libraries used to build LUMEN WILD: an interactive light-art installation combining projection, motion tracking, electronics, and physical movement.
 
