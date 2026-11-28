@@ -12,6 +12,18 @@ A collection of useful tools, libraries, documentation, and learning resources f
 - OpenCV: https://opencv.org/
 - Matplotlib: https://matplotlib.org/
 
+## Programming & Creative Coding
+
+- Python — https://www.python.org/
+- Arduino IDE — https://www.arduino.cc/en/software
+- Jupyter — https://jupyter.org/
+- Pygame — https://www.pygame.org/
+- NumPy — https://numpy.org/
+- OpenCV — https://opencv.org/
+- Matplotlib — https://matplotlib.org/
+
+---
+
 ## Interactive Coding
 - Jupyter: https://jupyter.org/
 
@@ -19,11 +31,12 @@ A collection of useful tools, libraries, documentation, and learning resources f
 - ESP32: https://www.espressif.com/
 - Arduino: https://www.arduino.cc/
 
-## Learning Resources
-- Python tutorials
-- Electronics tutorials
-- Projection mapping
-- Creative coding
+### Creative Coding
+- The Coding Train — https://thecodingtrain.com/
+- Processing Foundation — https://processing.org/
+- p5.js Tutorials — https://p5js.org/learn/
+- OpenFrameworks — https://openframeworks.cc/
+- Creative Applications Network — https://www.creativeapplications.net/
 
 
 # LUMEN WILD | Electronics & Creative Technology Resources
@@ -65,18 +78,6 @@ A collection of useful tools, libraries, documentation, and learning resources f
 - Tinkercad 3D — https://www.tinkercad.com/
 - FreeCAD — https://www.freecad.org/
 - Blender — https://www.blender.org/
-
----
-
-## Programming & Creative Coding
-
-- Python — https://www.python.org/
-- Arduino IDE — https://www.arduino.cc/en/software
-- Jupyter — https://jupyter.org/
-- Pygame — https://www.pygame.org/
-- NumPy — https://numpy.org/
-- OpenCV — https://opencv.org/
-- Matplotlib — https://matplotlib.org/
 
 ---
 
