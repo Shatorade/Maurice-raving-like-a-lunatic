@@ -116,4 +116,4 @@ If you see the success message, the imports worked.
 
 ---
 
-*LUMEN WILD is an ongoing creative technology experiment. This list is intended to help other artists, beginners, and curious makers explore the tools behind interactive visual art.*
+
