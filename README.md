@@ -4,7 +4,7 @@
 
 A beginner-friendly guide to the software, tools, and Python libraries used to build LUMEN WILD: an interactive light-art installation combining projection, motion tracking, electronics, and physical movement.
 
-The following tools have different jobs. Some are development environments, some are Python libraries, and others communicate with hardware.
+The following tools have different jobs. Some are development environments, some are Python libraries, and others communicate with hardware. i love Python because why nit program your computer to do everything instead of downpading a million different progrrams 
 
 # Python Tools & Libraries: A Beginner's Guide
 
